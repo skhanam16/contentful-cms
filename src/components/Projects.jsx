@@ -11,7 +11,7 @@ const Projects = () => {
     }
   return <section className="projects">
     <div className="title">
-        <h2>Projects</h2>
+        <h2>React Projects</h2>
         <div className="title-underline"></div>
     </div>
     <div className="project-center">
